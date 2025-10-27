@@ -3,4 +3,5 @@
 * 1 tsp salt
 * 1/2 onion
 * 1 tbsp coriander
+* chillis
 Enjoy!
